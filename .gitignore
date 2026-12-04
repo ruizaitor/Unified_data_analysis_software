@@ -1,0 +1,38 @@
+# Python / Entorno virtual
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDEs y editores
+.vscode/
+.serena/
+.spyproject/
+.DS_Store
+*.swp
+*.swo
+
+# Pruebas y caché
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Almacenes generados por la plataforma (DuckDB / Parquet / Zarr)
+.spectral_store/
+storage_v1/
+exports/
+
+# Archivos de datos experimentales pesados / nuevos
+# (Se conservan únicamente los 12 archivos de calibración/prueba históricos en dataFiles/ y PRINCETON/)
+dataFiles/Archivos_.sif/
+dataFiles/MASAS/Monedas/
+*.sif
+*.asc
+*.raw
+*.d/
+*.b/

@@ -1,0 +1,197 @@
+{
+  "description": "Reproducible synthetic intensity profiles; wavelength axes and file metadata are preserved.",
+  "seed": 20261204,
+  "files": [
+    {
+      "file": "Gain5.SPE",
+      "format": "SPE",
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "uint16",
+      "intensity_range": [
+        547.0,
+        1005.0
+      ],
+      "wavelength_points": 1024,
+      "seed": 9754223191274383622
+    },
+    {
+      "file": "Testfile_Single_SPE3.spe",
+      "format": "SPE",
+      "shape": [
+        1,
+        1,
+        512
+      ],
+      "dtype": "float32",
+      "intensity_range": [
+        899.0,
+        15768.0
+      ],
+      "wavelength_points": 512,
+      "seed": 9951569168264720844
+    },
+    {
+      "file": "W_lamp_0.SPE",
+      "format": "SPE",
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "uint16",
+      "intensity_range": [
+        1958.0,
+        6157.0
+      ],
+      "wavelength_points": 1024,
+      "seed": 12975054385625526383
+    },
+    {
+      "file": "W_lamp_1.SPE",
+      "format": "SPE",
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "uint16",
+      "intensity_range": [
+        1967.0,
+        6162.0
+      ],
+      "wavelength_points": 1024,
+      "seed": 13119017616531149477
+    },
+    {
+      "file": "W_lamp_2.SPE",
+      "format": "SPE",
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "uint16",
+      "intensity_range": [
+        1927.0,
+        6168.0
+      ],
+      "wavelength_points": 1024,
+      "seed": 13093202651170909745
+    },
+    {
+      "file": "W_lamp_3.SPE",
+      "format": "SPE",
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "uint16",
+      "intensity_range": [
+        1919.0,
+        6168.0
+      ],
+      "wavelength_points": 1024,
+      "seed": 5549256231799613840
+    },
+    {
+      "file": "W_lamp_4.SPE",
+      "format": "SPE",
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "uint16",
+      "intensity_range": [
+        1941.0,
+        6134.0
+      ],
+      "wavelength_points": 1024,
+      "seed": 3204822329934894451
+    },
+    {
+      "file": "W_lamp_5.SPE",
+      "format": "SPE",
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "uint16",
+      "intensity_range": [
+        1947.0,
+        6120.0
+      ],
+      "wavelength_points": 1024,
+      "seed": 10891930918783399786
+    },
+    {
+      "file": "W_lamp_6.SPE",
+      "format": "SPE",
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "uint16",
+      "intensity_range": [
+        1950.0,
+        6132.0
+      ],
+      "wavelength_points": 1024,
+      "seed": 12684664558849569571
+    },
+    {
+      "file": "W_lamp_7.SPE",
+      "format": "SPE",
+      "shape": [
+        1,
+        1,
+        1024
+      ],
+      "dtype": "uint16",
+      "intensity_range": [
+        1927.0,
+        6189.0
+      ],
+      "wavelength_points": 1024,
+      "seed": 10660998982726263435
+    },
+    {
+      "file": "blanco.xlsx",
+      "format": "XLSX",
+      "shape": [
+        1629,
+        30
+      ],
+      "dtype": "float64",
+      "intensity_range": [
+        -9.831752983134152,
+        49612.886576456374
+      ],
+      "wavelength_points": 1629,
+      "seed": 8519283012209801072
+    },
+    {
+      "file": "imagen_espectral_310.SPE",
+      "format": "SPE",
+      "shape": [
+        5,
+        256,
+        1024
+      ],
+      "dtype": "int32",
+      "intensity_range": [
+        232.0,
+        171186.0
+      ],
+      "wavelength_points": 1024,
+      "seed": 15167823176851986139
+    }
+  ]
+}

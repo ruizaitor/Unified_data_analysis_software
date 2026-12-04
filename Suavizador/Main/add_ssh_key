@@ -1,0 +1,8 @@
+#!/bin/bash
+
+echo "Iniciando el agente SSH..."
+eval "$(ssh-agent -s)" >/dev/null
+
+echo "Añadiendo la clave SSH..."
+ssh-add ~/.ssh/id_Github
+

@@ -1,0 +1,6 @@
+# Instalación recomendada (un único entorno .venv):
+#   python -m venv .venv
+#   .venv/Scripts/python -m pip install -e ".[all]"
+#
+# Este fichero se mantiene para quien prefiera pip -r; instala lo mismo que ".[all]".
+-e .[all]
